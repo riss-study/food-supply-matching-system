@@ -19,7 +19,9 @@ data class MessageThreadEntity(
     @Column("supplier_profile_id")
     val supplierProfileId: String,
     @Column("quote_id")
-    val quoteId: String,
+    val quoteId: String?,
+    @Column("contact_share_state")
+    val contactShareState: String = "not_requested",
     @Column("created_at")
     val createdAt: LocalDateTime,
 ) : Persistable<String> {
