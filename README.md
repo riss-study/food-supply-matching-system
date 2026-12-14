@@ -22,7 +22,7 @@
 
 | 영역 | 기술 |
 |---|---|
-| Backend | Kotlin 2.2.21, Spring Boot 4.0.2, Java 21, Spring WebFlux, Spring Security, R2DBC, Coroutines, Gradle 멀티모듈 |
+| Backend | Kotlin 2.2.21, Spring Boot 4.0.2, Java 21, Spring WebFlux, Spring Security, R2DBC, Reactor(Mono, Flux), Gradle 멀티모듈 |
 | Frontend | React 18, TypeScript 5, Vite 5, TanStack Query 5, Zustand 5, React Router 6, Tailwind CSS 3, i18next, Yarn 4.5 워크스페이스 |
 | Database / Cache | MariaDB 11.4 (R2DBC 단일 저장소), Redis Reactive |
 | Test / Docs | JUnit, StepVerifier, Vitest 3, Playwright 1.59, springdoc OpenAPI |
